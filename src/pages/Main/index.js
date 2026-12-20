@@ -78,9 +78,9 @@ function Main() {
         <ul className="md:flex items-center gap-[10px] text-body3 pt-1">
           <li>주식회사 딥플랩스 (대표자: 김민호)</li>
           <li className="text-gray-600 text-caption md:flex hidden">|</li>
-          <li>사업자 등록번호: 334-86-004048</li>
+          <li>사업자 등록번호: 334-86-04048</li>
           <li className="text-gray-600 text-caption md:flex hidden">|</li>
-          <li>통신판매신고번호: 2026-서울광진-0028</li>
+          <li>통신판매신고번호: 2026-별내-2034</li>
         </ul>
         <span className="flex text-gray-600 text-caption pt-3">
           ⓒ 2026. Deepple Labs Inc. All Rights reserved.
